@@ -34,27 +34,6 @@ jobs:
         run: |
           echo Add other actions to build,
           echo test, and deploy your project.
-# This XML file does not appear to have any style information associated with it. The document tree is shown below.
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
-<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
-<uses-permission android:name="android.permission.INTERNET"/>
-<uses-permission android:name="android.permission.CAMERA"/>
-<uses-feature android:name="android.hardware.camera.front" android:required="false"/>
-<application android:allowBackup="false" android:label="LockGuard" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false">
-<activity android:name=".MainActivity" android:exported="true">
-<intent-filter>
-<action android:name="android.intent.action.MAIN"/>
-<category android:name="android.intent.category.LAUNCHER"/>
-</intent-filter>
-</activity>
-<receiver android:name=".LockGuardAdminReceiver" android:description="@string/admin_description" android:label="LockGuard security monitor" android:permission="android.permission.BIND_DEVICE_ADMIN" android:exported="true">
-<meta-data android:name="android.app.device_admin" android:resource="@xml/device_admin"/>
-<intent-filter>
-<action android:name="android.app.action.DEVICE_ADMIN_ENABLED"/>
-<action android:name="android.app.action.ACTION_PASSWORD_FAILED"/>
-</intent-filter>
-</receiver>
 <service android:name=".AlarmService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
 </application>
 </manifest>
