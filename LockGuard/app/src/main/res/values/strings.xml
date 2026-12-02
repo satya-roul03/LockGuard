@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LockGuard</string>
+    <string name="admin_description">Monitors failed device unlock attempts and alerts the owner.</string>
+</resources>
